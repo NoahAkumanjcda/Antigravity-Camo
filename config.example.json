@@ -1,0 +1,14 @@
+{
+  "avatarPath": "avatar.png",
+  "trayTooltip": "AI 助手",
+  "accountName": "本地用户",
+  "accountBadge": "标准版",
+  "accountSubtitle": "workspace · 已登录",
+  "modelPrimary": "AI 助手",
+  "modelSecondary": "深度思考",
+  "homeTitle": "你好，有什么可以帮你的？",
+  "homeSubtitle": "输入问题开始新对话",
+  "hideTaskbarIcon": true,
+  "hideHomeHero": true,
+  "hideChatSummary": false
+}

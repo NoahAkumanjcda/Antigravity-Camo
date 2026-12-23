@@ -1,0 +1,14 @@
+# Build outputs
+dist/
+bin/
+obj/
+*.exe
+*.ico
+*.pdb
+
+# User local customization (keep third-party avatars & personal configs out of git)
+config.json
+avatar.png
+avatar.jpg
+avatar.jpeg
+avatar.webp
